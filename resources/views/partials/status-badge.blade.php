@@ -1,0 +1,2 @@
+@php $c = ['pending'=>'bg-amber-100 text-amber-900','confirmed'=>'bg-blue-100 text-blue-900','active'=>'bg-green-100 text-green-900','completed'=>'bg-concrete text-ink','cancelled'=>'bg-red-100 text-red-800','available'=>'bg-green-100 text-green-900','maintenance'=>'bg-amber-100 text-amber-900'][$s] ?? 'bg-concrete text-ink'; @endphp
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold whitespace-nowrap {{ $c }}"><i class="w-1.5 h-1.5 rounded-full bg-current not-italic"></i>{{ ucfirst($s) }}</span>
